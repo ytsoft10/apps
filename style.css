@@ -1,0 +1,19 @@
+/* 全ページ共通 */
+:root{color-scheme:light dark;--a:var(--al,#4b5563);--bg:#fbfbfa;--fg:#1d1d1b;--dim:#5b5b57;--card:#f0f0ed}
+@media(prefers-color-scheme:dark){:root{--a:var(--ad,#c3c8d0);--bg:#131312;--fg:#e6e5e1;--dim:#b1b0aa;--card:#1f1f1d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8}
+main{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:1.6rem;line-height:1.4;margin:0}
+a{color:var(--a)}
+img{display:block;width:56px;height:56px;flex:none;border-radius:22%}
+h2{font-size:1.1rem;color:var(--a);margin:2rem 0 .5rem}
+.head{display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem}
+.apps{list-style:none;margin:1.75rem 0 0;padding:0;display:grid;gap:.75rem}
+.apps a{display:flex;gap:1rem;align-items:center;padding:1rem;border-radius:12px;background:var(--card);color:inherit;text-decoration:none}
+.apps a:hover b,.apps a:focus-visible b{text-decoration:underline}
+.apps b{display:block;font-size:1.05rem}
+.apps span span,.dim{color:var(--dim);font-size:.9rem;line-height:1.6}
+.links{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+.links a{padding:.5rem 0}
+.none{padding-top:22vh}
